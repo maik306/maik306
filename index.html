@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mondelez Colombia - Vacantes de Empaque</title>
+    <style>
+        :root {
+            --mondelez-purple: #4b2682;
+            --mondelez-red: #ed1c24;
+            --bg-light: #f8f9fa;
+            --text-dark: #2d2d2d;
+        }
+
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            margin: 0;
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+        }
+
+        header {
+            background-color: var(--mondelez-purple);
+            color: white;
+            padding: 1.5rem;
+            text-align: center;
+            border-bottom: 4px solid var(--mondelez-red);
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        .hero-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+            margin-bottom: 2rem;
+            border-left: 8px solid var(--mondelez-red);
+        }
+
+        h2 { color: var(--mondelez-purple); margin-top: 0; }
+        
+        .grid-info {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin: 20px 0;
+        }
+
+        .info-item {
+            background: #f1ecf7;
+            padding: 15px;
+            border-radius: 10px;
+            border: 1px solid #ddd;
+        }
+
+        .info-item b { color: var(--mondelez-purple); display: block; margin-bottom: 5px; }
+
+        .price-tag {
+            font-size: 1.5rem;
+            color: #28a745;
+            font-weight: bold;
+            text-align: center;
+            padding: 15px;
+            background: #eaffed;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+
+        .form-container {
+            background: white;
+            padding: 2.5rem;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        .form-group { margin-bottom: 1.2rem; }
+        
+        label { display: block; margin-bottom: 0.5rem; font-weight: 600; font-size: 0.9rem; }
+        
+        input, select {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #eee;
+            border-radius: 8px;
+            box-sizing: border-box;
+            font-size: 1rem;
+        }
+
+        input:focus { border-color: var(--mondelez-purple); outline: none; }
+
+        .btn-enviar {
+            background: var(--mondelez-purple);
+            color: white;
+            border: none;
+            width: 100%;
+            padding: 18px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: transform 0.2s, background 0.3s;
+        }
+
+        .btn-enviar:hover { background: #3a1d66; transform: translateY(-2px); }
+
+        .footer-text {
+            text-align: center;
+            font-size: 0.8rem;
+            color: #888;
+            margin-top: 2rem;
+            padding-bottom: 2rem;
+        }
+
+        .no-inversion {
+            background: #fff3cd;
+            color: #856404;
+            padding: 10px;
+            border-radius: 5px;
+            text-align: center;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+
+        @media (max-width: 600px) {
+            .grid-info { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Mondelez International</h1>
+    <p>Convocatoria de Empleo - Colombia 2026</p>
+</header>
+
+<div class="container">
+    <div class="hero-card">
+        <h2>Vacante: Empacador desde Casa</h2>
+        <p>Únete a nuestro equipo para la temporada de remodelación. No se requiere experiencia previa, nosotros te capacitamos.</p>
+        
+        <div class="no-inversion">
+            ⚠️ Inversión: $0 (No debes pagar nada por trabajar)
+        </div>
+
+        <div class="grid-info">
+            <div class="info-item">
+                <b>📋 Labor:</b>
+                Empacar 300 dulces por semana (10 cajas de 30 dulces).
+            </div>
+            <div class="info-item">
+                <b>🚚 Logística:</b>
+                Entrega y recogida de mercancía directamente en tu domicilio.
+            </div>
+            <div class="info-item">
+                <b>🎓 Capacitación:</b>
+                Se brinda al momento de la entrega del producto.
+            </div>
+            <div class="info-item">
+                <b>🔞 Requisitos:</b>
+                Edad 18 a 65 años con Cédula de Ciudadanía vigente.
+            </div>
+        </div>
+
+        <div class="price-tag">
+            Pago Semanal Fijo: $500.000 COP
+            <div style="font-size: 0.9rem; font-weight: normal; color: #555;">Día de pago: Contra entrega de mercancía</div>
+        </div>
+    </div>
+
+    <div class="form-container">
+        <h3 style="text-align: center; color: var(--mondelez-purple);">Postúlate aquí</h3>
+        <form id="mondelezForm">
+            <div class="form-group">
+                <label>Nombre Completo</label>
+                <input type="text" name="nombre" placeholder="Nombre y apellidos" required>
+            </div>
+
+            <div style="display: flex; gap: 15px;">
+                <div class="form-group" style="flex: 1;">
+                    <label>Cédula de Ciudadanía</label>
+                    <input type="number" name="cedula" placeholder="Número de documento" required>
+                </div>
+                <div class="form-group" style="flex: 1;">
+                    <label>Celular / WhatsApp</label>
+                    <input type="tel" name="telefono" placeholder="3XX XXX XXXX" required>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>Correo Electrónico</label>
+                <input type="email" name="correo" placeholder="ejemplo@correo.com" required>
+            </div>
+
+            <div class="form-group">
+                <label>Ciudad y Departamento</label>
+                <input type="text" name="ciudad" placeholder="Ej: Bogotá, Cundinamarca" required>
+            </div>
+
+            <div class="form-group">
+                <label>Dirección de Residencia</label>
+                <input type="text" name="direccion" placeholder="Calle, Carrera, Barrio" required>
+            </div>
+
+            <button type="submit" class="btn-enviar">ENVIAR POSTULACIÓN GRATUITA</button>
+        </form>
+        <p style="font-size: 0.75rem; color: #999; text-align: center; margin-top: 15px;">
+            Al enviar, autorizas el manejo de datos para fines de contratación (Ley 1581 de 2012).
+        </p>
+    </div>
+
+    <div class="footer-text">
+        &copy; 2026 Mondelez Colombia S.A.S. - Talento Humano <br>
+        Esta es una página informativa para reclutamiento de personal externo.
+    </div>
+</div>
+
+<script>
+    document.getElementById('mondelezForm').addEventListener('submit', function(e) {
+        e.preventDefault();
+        alert('¡Postulación Recibida!\n\nGracias por tu interés. En un plazo de 24 a 48 horas, un coordinador de zona te contactará vía WhatsApp para coordinar la entrega de las 10 cajas y tu capacitación.');
+        this.reset();
+    });
+</script>
+
+</body>
+</html>
